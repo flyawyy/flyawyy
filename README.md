@@ -1,3 +1,3 @@
+<img data-importer="snake" src="https://raw.githubusercontent.com/flyawyy/flyawyy/snake-output/snake.svg" alt="Snake animation" />
 
-<h3 align="center">my portfolio: https://flyawyy.vercel.app
-
+###
